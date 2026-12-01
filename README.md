@@ -44,6 +44,15 @@ The slides for lectures 01–09 are in the `Presentations/` folder **for a limit
 
 We went through the mock midterm together in class on Tuesday, November 24. The questions are in `Mock_Midterm_Review.ipynb` and the solutions are in `Mock_Midterm_Solutions.ipynb`.
 
+## Upcoming dates
+
+| Date | What |
+|------|------|
+| Tue, 15.12.2026 | **Second half of the mock exam** is shared. It covers the material up to the end of the course. |
+| January 2027 | Lectures mainly cover **more complex versions** of the topics we have already done. |
+| Tue, 19.01.2027 | **Mock exam in class** (90 minutes). The answers are posted online afterwards so you can review them. |
+| Tue, 26.01.2027 | We **discuss the mock exam** answers in class. |
+
 ## Acknowledgements
 
 The README and repository setup were prepared with the help of [Claude](https://claude.ai) (Opus 5.5, Anthropic) through Claude Code.

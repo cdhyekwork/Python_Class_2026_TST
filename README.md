@@ -29,16 +29,20 @@ Course materials, announcements and the discussion board are on [Moodle](https:/
 | `04_Data_Types_Operators_Variables.ipynb` | Data types, operators and variables |
 | `05_Control_Structures_Conditionals.ipynb` | Control structures and conditionals |
 | `06_Control_Structures_Loops.ipynb` | Loops: `while`, `for`, `range`, `break` and `continue` |
+| `07_Functions_I.ipynb` | Functions I |
+| `08_Collections_Lists.ipynb` | Collections: lists |
+| `09_Collections_Dictionaries_Tuples_Sets.ipynb` | Collections: tuples, dictionaries and sets |
 | `Mock_Midterm_Review.ipynb` | Mock midterm practice questions |
-| `Presentations/` | Lecture slides 01–07 (temporary, see below) |
+| `Mock_Midterm_Solutions.ipynb` | Mock midterm solutions |
+| `Presentations/` | Lecture slides 01–09 (temporary, see below) |
 
 ## Slides (temporary)
 
-The slides for lectures 01–07 are in the `Presentations/` folder **for a limited time only**. They will be removed from this repository after Tuesday, November 24. After that, the slides will be available only on Moodle.
+The slides for lectures 01–09 are in the `Presentations/` folder **for a limited time only**. They will stay on GitHub until next year and will then be removed from this repository. After that, the slides will be available only on Moodle.
 
 ## Mock midterm review
 
-We will go through the mock midterm together **in person on Tuesday, November 24**. Try the questions in `Mock_Midterm_Review.ipynb` before class so you can bring your questions.
+We went through the mock midterm together in class on Tuesday, November 24. The questions are in `Mock_Midterm_Review.ipynb` and the solutions are in `Mock_Midterm_Solutions.ipynb`.
 
 ## Acknowledgements
 

@@ -19,7 +19,7 @@ MA Translation Science and Technology · MLT Lab, DFKI Saarbrücken
 
 Everything in this repository (example code and notebooks) is **optional** and does not count toward your grade. It is here to help you practise. Try the examples, change them and see what happens.
 
-Notebooks 05 and 06 end with **✍️ Your Turn** practice tasks and their solutions. Notebooks 04 and 07–09 contain only the lecture examples and in-class exercises. Homework is not included in this repository.
+**Note:** The end-of-lecture exercises, solutions and homework are only for the other version of this class, so they are not included in this repository.
 
 `my_module.py` is created live in class (lecture 07) and is not part of the repository.
 

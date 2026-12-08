@@ -17,7 +17,11 @@ MA Translation Science and Technology · MLT Lab, DFKI Saarbrücken
 
 ## About this material
 
-Everything in this repository (example code, notebooks and exercises) is **optional** and does not count toward your grade. It is here to help you practise. Try the examples, change them and see what happens.
+Everything in this repository (example code and notebooks) is **optional** and does not count toward your grade. It is here to help you practise. Try the examples, change them and see what happens.
+
+Notebooks 05 and 06 end with **✍️ Your Turn** practice tasks and their solutions. Notebooks 04 and 07–09 contain only the lecture examples and in-class exercises. Homework is not included in this repository.
+
+`my_module.py` is created live in class (lecture 07) and is not part of the repository.
 
 Course materials, announcements and the discussion board are on [Moodle](https://moodle.uni-saarland.de/enrol/index.php?id=11058).
 
@@ -29,9 +33,9 @@ Course materials, announcements and the discussion board are on [Moodle](https:/
 | `04_Data_Types_Operators_Variables.ipynb` | Data types, operators and variables |
 | `05_Control_Structures_Conditionals.ipynb` | Control structures and conditionals |
 | `06_Control_Structures_Loops.ipynb` | Loops: `while`, `for`, `range`, `break` and `continue` |
-| `07_Functions_I.ipynb` | Functions I |
-| `08_Collections_Lists.ipynb` | Collections: lists |
-| `09_Collections_Dictionaries_Tuples_Sets.ipynb` | Collections: tuples, dictionaries and sets |
+| `07_Functions_I.ipynb` | Functions I: definitions, `return`, parameters and modules (incl. `if __name__ == "__main__":`) |
+| `08_Collections_Lists.ipynb` | Collections: lists, slicing, shared references, nested lists, `is` vs `==` |
+| `09_Collections_Dictionaries_Tuples_Sets.ipynb` | Collections: tuples, dictionaries, sets, type conversion, mutability and hashing |
 | `Mock_Midterm_Review.ipynb` | Mock midterm practice questions |
 | `Mock_Midterm_Solutions.ipynb` | Mock midterm solutions |
 | `Presentations/` | Lecture slides 01–09 (temporary, see below) |

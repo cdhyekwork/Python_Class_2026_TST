@@ -11,3 +11,6 @@ __pycache__/
 .ipynb_checkpoints/
 .venv/
 venv/
+
+# Created live in class – not committed
+my_module.py
